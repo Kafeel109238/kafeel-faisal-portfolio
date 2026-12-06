@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Home | Kafeel Faisal</title>
+    <meta name="description"
+        content="Kafeel Faisal is a graphic designer and web developer creating thoughtful visual designs and modern websites.">
+    <meta property="og:title" content="Home | Kafeel Faisal">
+    <meta property="og:description"
+        content="Kafeel Faisal is a graphic designer and web developer creating thoughtful visual designs and modern websites.">
+    <meta property="og:type" content="website">
+    <!-- FAVICON: add assets/icons/favicon.png -->
+    <link rel="icon" href="assets/icons/favicon.png">
+    <meta name="theme-color" content="#00124d">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body><a href="#main" style="position:absolute;left:-999px" onfocus="this.style.left='8px'">Skip to content</a>
+    <header id="site-header"></header>
+    <main id="main">
+        <section class="hero"><svg class="lines" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M-20 700 C300 500 500 900 800 600 S1200 200 1480 380" />
+                <path d="M-20 300 C250 100 600 450 900 250 S1300 500 1480 150" />
+                <circle cx="1050" cy="430" r="230" />
+                <circle cx="1050" cy="430" r="330" />
+            </svg><span class="mono" aria-hidden="true">KF</span><span class="chip l"
+                style="--d:5;right:14%;top:28%">Graphic Design</span><span class="chip b l"
+                style="--d:6;right:30%;bottom:22%">Web Development</span>
+            <h1 class="l">Turning Ideas Into Digital Experiences.</h1>
+            <p class="l" style="--d:2">I create thoughtful visual designs and modern websites that bring ideas to life.
+                Combining creativity, design and technology to build meaningful digital experiences.</p>
+            <div class="cta l" style="--d:3"><a class="btn" href="#work">Explore My Work</a><a class="btn o"
+                    href="contact.html">Let's Connect</a></div><i class="blob a"></i><i class="blob b"></i><i
+                class="blob c"></i><svg class="badge" viewBox="0 0 130 130" aria-hidden="true">
+                <defs>
+                    <path id="cp" d="M65 65m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0" />
+                </defs><text>
+                    <textPath href="#cp">LET'S CREATE TOGETHER • KF • </textPath>
+                </text>
+            </svg><span class="scroll">Scroll</span>
+        </section>
+        <div class="band" aria-hidden="true">
+            <div><span>Graphic Design</span><span>Web Development</span><span>Graphic Design</span><span>Web
+                    Development</span><span>Graphic Design</span><span>Web Development</span><span>Graphic
+                    Design</span><span>Web Development</span></div>
+        </div>
+        <section id="work">
+            <h2 class="rv">Featured Work</h2>
+            <p class="sub rv">A selection of graphic design and web development projects.</p>
+            <div class="grid" id="grid" data-kind="home" style="margin-top:48px"></div>
+        </section>
+        <section>
+            <h2 class="rv" style="margin-bottom:48px">What I Do</h2>
+            <div class="two">
+                <div class="svc a rv">
+                    <h3 style="font-size:2rem">Graphic Design</h3>
+                    <p>Creating clear, memorable and visually engaging designs that communicate ideas effectively.</p><a
+                        class="btn w" href="graphic-design.html">View Graphic Design</a>
+                </div>
+                <div class="svc b rv">
+                    <h3 style="font-size:2rem">Web Development</h3>
+                    <p>Building modern, responsive and user-friendly websites with attention to detail and
+                        functionality.</p><a class="btn" href="web-development.html">View Web Development</a>
+                </div>
+            </div>
+        </section>
+        <section style="background:var(--off)">
+            <div class="two">
+                <h2 class="rv">Designing With Purpose. Building With Precision.</h2>
+                <div class="rv">
+                    <p>I'm Kafeel Faisal, a graphic designer and web developer. I enjoy turning ideas into clear visuals
+                        and well-built websites that are easy to use on any device.</p>
+                    <p style="margin-top:2rem"><a class="btn o" href="about.html">More About Me</a></p>
+                </div>
+            </div>
+        </section>
+        <section class="dark">
+            <h2 class="rv">Have an Idea in Mind?</h2>
+            <p class="sub rv">Let's turn your next idea into something meaningful.</p>
+            <p class="rv" style="margin-top:2rem"><a class="btn w" href="contact.html">Let's Talk</a></p>
+        </section>
+        <div id="modal" role="dialog" aria-modal="true" aria-label="Details">
+            <div id="mbox">
+                <div id="mbody"></div>
+                <div class="mnav"><button id="mprev">← Previous</button><button id="mnext">Next →</button><button
+                        id="mclose">Close</button></div>
+            </div>
+        </div>
+    </main>
+    <footer id="site-footer"></footer>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+
+</html>
